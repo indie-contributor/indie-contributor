@@ -6,6 +6,7 @@ Currently building **[MacroLab](https://g10app.com/)**—an adaptive nutrition s
 
 ## Experience
 
+- **Revolut** — Launching new products
 - **Goodnotes** — built infrastructure supporting 150+ engineers
 - **Tabby** — worked on security and infrastructure for 30+ engineers, as well as products including Tabby Card
 - **Yandex** — worked across banking, voice-assistant, and browser products
